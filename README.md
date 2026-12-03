@@ -28,6 +28,7 @@
 |---|---|---|
 | [Clipy #920](https://github.com/clipy-recorder/clipy/pull/920) | Fixed meeting action items losing their text when the Markdown line ended with spaces, and added regression tests. | ✅ Merged |
 | [Clipy #1045](https://github.com/clipy-recorder/clipy/issues/1045) | Found and reported that Library day headings drop the year, so old recordings look like this year's. Fix and tests [in my fork](https://github.com/SanjayS1ngh/clipy/tree/fix/library-day-label-year). | 🔍 Reported |
+| [Clipy #1065](https://github.com/clipy-recorder/clipy/issues/1065) | Found that `modelStatus` and `downloadModel` accept "constructor", "toString" and "__proto__" as speech model names, giving a wrong answer or a crash instead of a clear error. Fix and tests [in my fork](https://github.com/SanjayS1ngh/clipy/tree/fix/local-model-inherited-names). | 🔍 Reported |
 
 ## 🛠️ Tech I use
 
