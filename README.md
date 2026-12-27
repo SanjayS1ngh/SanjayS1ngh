@@ -34,7 +34,7 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=js,linux,cpp,mysql,react,redux,html,css,rust,nodejs,express,mongodb,redis,ec2,s3,git,github,docker,gitlab,postman,netlify&perline=8" alt="Tech stack icons" />
+<img src="https://skillicons.dev/icons?i=js,cpp,rust,html,css,react,redux,nodejs,express,mongodb,mysql,redis,aws,docker,linux,git,github,gitlab,postman,netlify&perline=10" alt="Tech stack icons" />
 
 </div>
 
